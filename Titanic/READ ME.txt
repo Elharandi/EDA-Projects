@@ -1,0 +1,29 @@
+The Titanic Project Recap
+We treated this common dataset like a real client deliverable. Here is the workflow we executed:
+
+Step 1: Data Audit: We didn't just load data; we visualized missing values to decide what to keep (Age) and what to drop (Cabin).
+
+Step 2: Univariate Analysis: We established a baseline. We saw that the majority of people died (38% survival rate) and that the population was mostly adults with a small spike of infants.
+
+Step 3: Bivariate Analysis: We proved two key hypotheses:
+
+Gender: Women survived at a much higher rate.
+
+Class: Wealth was a massive predictor of survival.
+
+Step 4: Feature Engineering (The "Edge"): We created new data from scratch:
+
+Family Size: Discovered that solo travelers and huge families died most often, while small families (2-4 people) survived best.
+
+Titles: Extracted "Mr", "Mrs", and "Master" to better categorize passengers.
+
+Step 5: Intelligent Cleaning: We filled missing ages based on Title (e.g., a "Master" gets a child's age) rather than a global average, ensuring data integrity.
+
+
+
+How to Reproduce
+Clone this repository.
+
+Install requirements: pip install pandas seaborn matplotlib
+
+Run the Jupyter Notebook: Titanic_EDA_Project.ipynb
